@@ -1,0 +1,49 @@
+name: Profile activity
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '17 2 * * 1'
+  push:
+    paths: ['.github/workflows/activity.yml']
+permissions:
+  contents: write
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - name: Draw public activity and language cards
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh api graphql -f query='{user(login:"rishi123-developer"){contributionsCollection{contributionCalendar{totalContributions weeks{contributionDays{contributionCount}}}} repositories(first:100,privacy:PUBLIC,isFork:false,ownerAffiliations:OWNER){totalCount nodes{primaryLanguage{name} stargazerCount}}}}' > "$RUNNER_TEMP/profile.json"
+          python3 - "$RUNNER_TEMP/profile.json" <<'PY'
+          import json,sys,html,collections
+          user=json.load(open(sys.argv[1]))['data']['user']
+          cal=user['contributionsCollection']['contributionCalendar']
+          repos=user['repositories']['nodes']
+          langs=collections.Counter(r['primaryLanguage']['name'] for r in repos if r['primaryLanguage'])
+          svg=['<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="324" viewBox="0 0 1080 324"><rect width="1080" height="324" fill="#09192a" rx="20"/><g font-family="Verdana,sans-serif" fill="#effaff">']
+          def label(x,y,s,size=21,color='#effaff'):
+              svg.append(f'<text x="{x}" y="{y}" font-size="{size}" fill="{color}">{html.escape(str(s))}</text>')
+          label(36,51,str(cal['totalContributions'])+' contributions',30)
+          label(36,85,'Past year',19,'#69e6cf')
+          for i,w in enumerate(cal['weeks']):
+              for j,d in enumerate(w['contributionDays']):
+                  color=['#1c344b','#165e68','#128c89','#2ac5ac','#9cffe7'][min(4,d['contributionCount'].bit_length())]
+                  svg.append(f'<rect x="{36+12*i}" y="{112+15*j}" width="10" height="12" rx="2" fill="{color}"/>')
+          label(36,277,f"{len(repos)} public non-fork repositories   /   {sum(r['stargazerCount'] for r in repos)} stars")
+          label(718,50,'Primary languages',27)
+          label(718,83,'By repository count',18,'#69e6cf')
+          for i,(name,n) in enumerate(langs.most_common(5)):
+              y=124+39*i
+              label(718,y,name,19)
+              label(1010,y,n,19)
+              svg.append(f'<rect x="869" y="{y-12}" width="{125*n/max(langs.values())}" height="10" rx="5" fill="#53e4cf"/>')
+          open('activity.svg','w').write(''.join(svg)+'</g></svg>')
+          PY
+          git add activity.svg
+          git diff --cached --quiet && exit 0
+          git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m 'Refresh profile activity'
+          git push
