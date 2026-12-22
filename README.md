@@ -8,6 +8,15 @@ I'm a computer engineering student in Vadodara, India. I build web apps and tool
 
 **[UGAC Creator Studio](https://github.com/rishi123-developer/UGAC-Creator-Studio)** turns recorded lessons into short clips on Windows. The footage stays on the laptop. Creators can review suggested cuts and captions, then fine-tune the audio and graphics before exporting.
 
+<details>
+<summary>See the editor and explore the implementation</summary>
+
+[![Creator Studio editing a synthetic video](https://raw.githubusercontent.com/rishi123-developer/UGAC-Creator-Studio/main/Screenshots/Editor.png)](https://github.com/rishi123-developer/UGAC-Creator-Studio)
+
+[Architecture](https://github.com/rishi123-developer/UGAC-Creator-Studio/blob/main/Documentation/ARCHITECTURE.md) · [Test results](https://github.com/rishi123-developer/UGAC-Creator-Studio/blob/main/Documentation/TESTING_REPORT.md) · [Known limitations](https://github.com/rishi123-developer/UGAC-Creator-Studio/blob/main/KNOWN_ISSUES.md)
+
+</details>
+
 ## More projects
 
 | Project | What I built |
@@ -15,6 +24,20 @@ I'm a computer engineering student in Vadodara, India. I build web apps and tool
 | [LifeSync AI](https://github.com/rishi123-developer/LifeSync-AI-AMD-Slingshot) | A Python prototype that matches sample interests to movies and events using explicit rules. |
 | [COVID-19 Dashboard](https://github.com/rishi123-developer/covid-dashboard) | An interactive dashboard for exploring COVID-19 data with Python and Streamlit. |
 | [Personal portfolio](https://github.com/rishi123-developer/rishi-jethva-portfolio) | The source for my developer portfolio and project showcase. |
+
+<details>
+<summary>Explore my work at UGAC and creator tools in design</summary>
+
+- [UGAC website](https://github.com/rishi123-developer/ugac-website) — Static site built with Next.js, TypeScript and Tailwind CSS.
+- [CreatorSahayak](https://github.com/rishi123-developer/CreatorSahayak) — A design proposal for planning videos in Hindi, Gujarati and Hinglish.
+
+</details>
+
+## GitHub activity
+
+![Past year of contributions, public repository statistics and primary languages](./activity.svg)
+
+Updated weekly from GitHub. Language counts use each public, non-fork repository’s primary language.
 
 ## Project checks
 
