@@ -12,7 +12,7 @@ I'm a computer engineering student in Vadodara, India. I build web apps and tool
 
 | Project | What I built |
 | --- | --- |
-| [LifeSync AI](https://github.com/rishi123-developer/LifeSync-AI-AMD-Slingshot) | A recommendation dashboard for movies, events, fashion and travel. |
+| [LifeSync AI](https://github.com/rishi123-developer/LifeSync-AI-AMD-Slingshot) | A Python prototype that matches sample interests to movies and events using explicit rules. |
 | [COVID-19 Dashboard](https://github.com/rishi123-developer/covid-dashboard) | An interactive dashboard for exploring COVID-19 data with Python and Streamlit. |
 | [Personal portfolio](https://github.com/rishi123-developer/rishi-jethva-portfolio) | The source for my developer portfolio and project showcase. |
 
