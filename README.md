@@ -18,11 +18,11 @@ I'm a computer engineering student in Vadodara, India. I build web apps and tool
 
 ## Project checks
 
-| Project | What runs on GitHub Actions | Latest run |
-| --- | --- | --- |
-| [Creator Studio](https://github.com/rishi123-developer/UGAC-Creator-Studio) | Windows launch and synthetic video export | [![Creator Studio CI](https://github.com/rishi123-developer/UGAC-Creator-Studio/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/rishi123-developer/UGAC-Creator-Studio/actions/workflows/ci.yml) |
-| [LifeSync AI](https://github.com/rishi123-developer/LifeSync-AI-AMD-Slingshot) | Recommendation rules and sample profile | [![LifeSync AI CI](https://github.com/rishi123-developer/LifeSync-AI-AMD-Slingshot/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/rishi123-developer/LifeSync-AI-AMD-Slingshot/actions/workflows/ci.yml) |
-| [UGAC website](https://github.com/rishi123-developer/ugac-website) | Type checks, lint, static build and dependency audit | [![UGAC website CI](https://github.com/rishi123-developer/ugac-website/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/rishi123-developer/ugac-website/actions/workflows/ci.yml) |
+| Project | What runs on GitHub Actions | Latest run | Commits |
+| --- | --- | --- | --- |
+| [Creator Studio](https://github.com/rishi123-developer/UGAC-Creator-Studio) | Windows launch and synthetic video export | [![Creator Studio CI](https://github.com/rishi123-developer/UGAC-Creator-Studio/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/rishi123-developer/UGAC-Creator-Studio/actions/workflows/ci.yml) | [![Commits on main](https://img.shields.io/github/commit-activity/t/rishi123-developer/UGAC-Creator-Studio/main?label=total&color=087F78)](https://github.com/rishi123-developer/UGAC-Creator-Studio/commits/main/) |
+| [LifeSync AI](https://github.com/rishi123-developer/LifeSync-AI-AMD-Slingshot) | Recommendation rules and sample profile | [![LifeSync AI CI](https://github.com/rishi123-developer/LifeSync-AI-AMD-Slingshot/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/rishi123-developer/LifeSync-AI-AMD-Slingshot/actions/workflows/ci.yml) | [![Commits on main](https://img.shields.io/github/commit-activity/t/rishi123-developer/LifeSync-AI-AMD-Slingshot/main?label=total&color=087F78)](https://github.com/rishi123-developer/LifeSync-AI-AMD-Slingshot/commits/main/) |
+| [UGAC website](https://github.com/rishi123-developer/ugac-website) | Type checks, lint, static build and dependency audit | [![UGAC website CI](https://github.com/rishi123-developer/ugac-website/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/rishi123-developer/ugac-website/actions/workflows/ci.yml) | [![Commits on main](https://img.shields.io/github/commit-activity/t/rishi123-developer/ugac-website/main?label=total&color=087F78)](https://github.com/rishi123-developer/ugac-website/commits/main/) |
 
 ## Tools I use
 
